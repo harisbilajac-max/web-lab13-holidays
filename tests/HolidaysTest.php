@@ -24,7 +24,7 @@ final class HolidaysTest extends TestCase
             'onWeekend' => 0,
             'holidays' => [[
                 'date' => '2027-01-01',
-                'weekday' => 'Monday',
+                'weekday' => 'Friday',
                 'name' => "New Year's Day",
                 'localName' => 'Nova godina',
                 'regions' => [],
