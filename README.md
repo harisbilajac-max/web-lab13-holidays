@@ -31,4 +31,4 @@ GitHub Actions runs the tests on every push. The platform deploys `main` only af
 
 https://github.com/harisbilajac-max/web-lab13-holidays/actions/runs/52134855211
 
-Link added after Task 5.
+
