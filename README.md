@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/harisbilajac-max/web-lab13-holidays/actions/workflows/ci.yml/badge.svg)
 
-**Live:** link added after the deploy
+**Live:** https://web-lab13-holidays.onrender.com
 
 Shows the public holidays of a country for a chosen year, the next one, and how many fall on a weekend. IT 2001 Web Programming, Lab 13.
 
